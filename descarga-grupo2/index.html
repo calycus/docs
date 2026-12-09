@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Descargar PDF · Grupo 2</title>
+  <title>Grupo 2 · Ver y descargar</title>
   <style>
     :root {
       --green: #1b5e4b;
@@ -15,40 +15,38 @@
     body {
       margin: 0;
       min-height: 100vh;
-      font-family: Georgia, "Times New Roman", serif;
+      font-family: system-ui, -apple-system, sans-serif;
       color: var(--text);
       background:
         radial-gradient(circle at 10% 0%, #d7ebe3 0%, transparent 45%),
         radial-gradient(circle at 100% 100%, #cfe3df 0%, transparent 40%),
         var(--bg);
-      display: grid;
-      place-items: center;
-      padding: 24px;
+      padding: 20px 16px 40px;
     }
     main {
-      width: min(440px, 100%);
-      background: rgba(255,255,255,0.92);
+      width: min(520px, 100%);
+      margin: 0 auto;
+      background: rgba(255,255,255,0.95);
       border: 1px solid #c9ddd5;
-      padding: 28px 22px;
+      padding: 24px 18px;
       text-align: center;
     }
     p.kicker {
       margin: 0 0 8px;
-      font-family: system-ui, sans-serif;
       font-size: 12px;
       letter-spacing: 0.08em;
       text-transform: uppercase;
       color: var(--green-2);
     }
     h1 {
-      margin: 0 0 12px;
-      font-size: 1.55rem;
+      margin: 0 0 10px;
+      font-family: Georgia, serif;
+      font-size: 1.45rem;
       line-height: 1.25;
       color: var(--green);
     }
     p {
-      margin: 0 0 22px;
-      font-family: system-ui, sans-serif;
+      margin: 0 0 18px;
       font-size: 0.95rem;
       line-height: 1.45;
       color: #40554d;
@@ -56,22 +54,24 @@
     a.btn {
       display: block;
       width: 100%;
-      padding: 16px 18px;
+      padding: 15px 16px;
+      margin: 0 0 10px;
       border-radius: 10px;
       background: var(--green);
       color: #fff;
       text-decoration: none;
-      font-family: system-ui, sans-serif;
       font-weight: 700;
-      font-size: 1.05rem;
+      font-size: 1.02rem;
     }
-    a.btn:active { transform: scale(0.98); }
-    a.secondary {
-      display: inline-block;
-      margin-top: 14px;
-      font-family: system-ui, sans-serif;
-      font-size: 0.9rem;
-      color: var(--green-2);
+    a.btn.secondary {
+      background: #fff;
+      color: var(--green);
+      border: 2px solid var(--green);
+    }
+    .hint {
+      margin-top: 8px;
+      font-size: 0.85rem;
+      color: #5a6b66;
     }
   </style>
 </head>
@@ -79,9 +79,11 @@
   <main>
     <p class="kicker">Grupo 2 · UTM</p>
     <h1>Igualdad en disputa</h1>
-    <p>PDF listo para tu exposición: tema, tres momentos, roles de 5 integrantes y frase final.</p>
-    <a class="btn" href="./Grupo2_Equidad_de_Genero_Campana.pdf" download="Grupo2_Equidad_de_Genero_Campana.pdf">Descargar PDF</a>
-    <a class="secondary" href="./Grupo2_Equidad_de_Genero_Campana.pdf" target="_blank" rel="noopener">Abrir en el navegador</a>
+    <p>Si el PDF no se abre en el teléfono, usa primero <b>Ver páginas</b>. Ahí se ve todo el contenido.</p>
+    <a class="btn" href="./ver.html">Ver páginas (recomendado)</a>
+    <a class="btn secondary" href="./Grupo2_Equidad_de_Genero_Campana.pdf" download="Grupo2_Equidad_de_Genero_Campana.pdf">Descargar PDF</a>
+    <a class="btn secondary" href="https://docs.google.com/gview?embedded=true&amp;url=https://raw.githubusercontent.com/calycus/docs/cursor/descarga-pdf-grupo2-691a/descarga-grupo2/Grupo2_Equidad_de_Genero_Campana.pdf" target="_blank" rel="noopener">Abrir PDF en visor</a>
+    <p class="hint">PDF de 5 páginas · respuestas completas de la consigna</p>
   </main>
 </body>
 </html>

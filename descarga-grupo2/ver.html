@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ver respuestas · Grupo 2</title>
+  <style>
+    :root { --green: #1b5e4b; --bg: #eef4f1; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: #1f2a26;
+    }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 2;
+      background: var(--green);
+      color: #fff;
+      padding: 12px 14px;
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      justify-content: space-between;
+    }
+    header strong { font-size: 0.95rem; }
+    header a {
+      color: #fff;
+      text-decoration: none;
+      font-size: 0.9rem;
+      border: 1px solid rgba(255,255,255,0.5);
+      padding: 6px 10px;
+      border-radius: 8px;
+    }
+    .wrap {
+      width: min(720px, 100%);
+      margin: 0 auto;
+      padding: 14px 10px 36px;
+    }
+    figure {
+      margin: 0 0 14px;
+      background: #fff;
+      border: 1px solid #c9ddd5;
+      overflow: hidden;
+    }
+    figcaption {
+      padding: 8px 10px;
+      font-size: 0.85rem;
+      color: #40554d;
+      border-bottom: 1px solid #e2ece7;
+    }
+    img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <strong>Grupo 2 · Respuestas</strong>
+    <a href="./Grupo2_Equidad_de_Genero_Campana.pdf" download>Descargar PDF</a>
+  </header>
+  <div class="wrap">
+    <figure>
+      <figcaption>Página 1 · Portada</figcaption>
+      <img src="./page-1.png" alt="Página 1 del PDF Grupo 2" loading="eager" />
+    </figure>
+    <figure>
+      <figcaption>Página 2 · Equipo, objetivo y desafío</figcaption>
+      <img src="./page-2.png" alt="Página 2 del PDF Grupo 2" loading="lazy" />
+    </figure>
+    <figure>
+      <figcaption>Página 3 · Primer y segundo momento</figcaption>
+      <img src="./page-3.png" alt="Página 3 del PDF Grupo 2" loading="lazy" />
+    </figure>
+    <figure>
+      <figcaption>Página 4 · Acciones, mensaje y producto final</figcaption>
+      <img src="./page-4.png" alt="Página 4 del PDF Grupo 2" loading="lazy" />
+    </figure>
+    <figure>
+      <figcaption>Página 5 · Respuesta final</figcaption>
+      <img src="./page-5.png" alt="Página 5 del PDF Grupo 2" loading="lazy" />
+    </figure>
+  </div>
+</body>
+</html>
